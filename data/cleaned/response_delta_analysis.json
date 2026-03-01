@@ -1,0 +1,26 @@
+{
+  "Nepal 2015": {
+    "system_alert": "2015-04-25T06:11:00+00:00",
+    "media_peak": "2015-04-27T00:00:00",
+    "delta_hours": 41.82,
+    "ci_lower": 41.32,
+    "ci_upper": 42.32,
+    "max_articles": 412,
+    "interpretation": "Media attention peaked 41.82 hours after system alert (95% CI: 41.32-42.32 hours)"
+  },
+  "Myanmar 2025": {
+    "system_alert": "2025-03-28T04:37:00+00:00",
+    "media_peak": "2025-03-31T00:00:00",
+    "delta_hours": 67.38,
+    "ci_lower": 66.88,
+    "ci_upper": 67.88,
+    "max_articles": 267,
+    "interpretation": "Media attention peaked 67.38 hours after system alert (95% CI: 66.88-67.88 hours)"
+  },
+  "comparison": {
+    "nepal_delta_hours": 41.82,
+    "myanmar_delta_hours": 67.38,
+    "difference_hours": 25.56,
+    "finding": "Myanmar media response was 25.56 hours slower than Nepal"
+  }
+}

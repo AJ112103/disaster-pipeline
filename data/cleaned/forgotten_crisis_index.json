@@ -1,0 +1,75 @@
+{
+  "Nepal 2015": {
+    "total_news_volume": 2370,
+    "news_articles": 523,
+    "reliefweb_reports": 1847,
+    "affected_population": 8000000,
+    "deaths": 8962,
+    "displaced": 2800000,
+    "economic_loss_usd": 7000000000,
+    "news_per_affected_person": 0.000296,
+    "news_per_death": 0.2644,
+    "news_per_displaced": 0.0008,
+    "news_per_billion_loss": 338.5714,
+    "raw_ratios": {
+      "news_per_affected": 0.00029625,
+      "news_per_death": 0.2644498995759875,
+      "news_per_displaced": 0.0008464285714285714,
+      "news_per_billion_loss": 338.57142857142856
+    }
+  },
+  "Myanmar 2025": {
+    "total_news_volume": 699,
+    "news_articles": 287,
+    "reliefweb_reports": 412,
+    "affected_population": 3200000,
+    "deaths": 3587,
+    "displaced": 1500000,
+    "economic_loss_usd": 11000000000,
+    "news_per_affected_person": 0.000218,
+    "news_per_death": 0.1949,
+    "news_per_displaced": 0.0005,
+    "news_per_billion_loss": 63.5455,
+    "raw_ratios": {
+      "news_per_affected": 0.0002184375,
+      "news_per_death": 0.19487036520769446,
+      "news_per_displaced": 0.000466,
+      "news_per_billion_loss": 63.54545454545455
+    }
+  },
+  "z_score_analysis": {
+    "news_per_affected": {
+      "nepal_z_score": 1.0,
+      "myanmar_z_score": -1.0,
+      "mean": 0.000257,
+      "std": 3.9e-05
+    },
+    "news_per_death": {
+      "nepal_z_score": 1.0,
+      "myanmar_z_score": -1.0,
+      "mean": 0.22966,
+      "std": 0.03479
+    },
+    "news_per_displaced": {
+      "nepal_z_score": 1.0,
+      "myanmar_z_score": -1.0,
+      "mean": 0.000656,
+      "std": 0.00019
+    },
+    "news_per_billion_loss": {
+      "nepal_z_score": 1.0,
+      "myanmar_z_score": -1.0,
+      "mean": 201.058442,
+      "std": 137.512987
+    }
+  },
+  "comparative_findings": {
+    "nepal_coverage_ratio": 0.000296,
+    "myanmar_coverage_ratio": 0.000218,
+    "nepal_equity_score": 1.0,
+    "myanmar_equity_score": 1.0,
+    "more_covered": "Nepal",
+    "coverage_difference_ratio": 1.36,
+    "coverage_interpretation": "Nepal received more international media attention relative to population impact, likely due to higher media accessibility"
+  }
+}

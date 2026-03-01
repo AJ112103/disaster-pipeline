@@ -1,0 +1,112 @@
+{
+  "Nepal 2015": {
+    "ngos": {
+      "Red Cross": 3,
+      "UNICEF": 4,
+      "WHO": 1,
+      "MSF": 2,
+      "Oxfam": 2,
+      "Save the Children": 2,
+      "WFP": 2,
+      "USAID": 2
+    },
+    "governments": {
+      "Nepal": 43,
+      "India": 1,
+      "China": 1,
+      "UN": 4
+    },
+    "agencies": {
+      "World Bank": 1
+    },
+    "death_counts": [],
+    "monetary_amounts": [
+      "415",
+      "20",
+      "7",
+      "75",
+      "7"
+    ],
+    "locations": [
+      [
+        "Nepal",
+        43
+      ],
+      [
+        "Kathmandu",
+        4
+      ],
+      [
+        "India",
+        1
+      ],
+      [
+        "Valley",
+        2
+      ]
+    ],
+    "co_occurrence_matrix": {}
+  },
+  "Myanmar 2025": {
+    "ngos": {
+      "Red Cross": 1,
+      "UNICEF": 2,
+      "WHO": 1,
+      "MSF": 1,
+      "Oxfam": 1,
+      "Save the Children": 1,
+      "WFP": 2,
+      "UNDP": 1,
+      "IRC": 1
+    },
+    "governments": {
+      "Myanmar": 34,
+      "Thailand": 6,
+      "UN": 3,
+      "ASEAN": 2
+    },
+    "agencies": {
+      "ASEAN": 2,
+      "ADB": 1
+    },
+    "death_counts": [],
+    "monetary_amounts": [
+      "287",
+      "11",
+      "150",
+      "11",
+      "11"
+    ],
+    "locations": [
+      [
+        "Myanmar",
+        34
+      ],
+      [
+        "Mandalay",
+        2
+      ],
+      [
+        "Sagaing",
+        1
+      ],
+      [
+        "Thailand",
+        6
+      ],
+      [
+        "Bangkok",
+        1
+      ],
+      [
+        "Bagan",
+        2
+      ],
+      [
+        "Region",
+        3
+      ]
+    ],
+    "co_occurrence_matrix": {}
+  }
+}

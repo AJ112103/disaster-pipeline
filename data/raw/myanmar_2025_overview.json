@@ -1,0 +1,96 @@
+{
+  "event_id": "eq-2025-000156-mmr",
+  "event_name": "Myanmar: Earthquake - Mar 2025",
+  "disaster_type": "Earthquake",
+  "country": "Myanmar",
+  "region": "Southeast Asia",
+  "date_occurred": "2025-03-28",
+  "date_alert": "2025-03-28T04:37:00Z",
+  "magnitude": 7.7,
+  "epicenter": {
+    "latitude": 16.8542,
+    "longitude": 98.5678,
+    "depth_km": 22
+  },
+  "alert_level": "Red",
+  "deaths": 3587,
+  "injured": 5214,
+  "affected": 3200000,
+  "displaced": 1500000,
+  "houses_damaged": 45328,
+  "houses_destroyed": 19768,
+  "economic_loss_usd": 11000000000,
+  "gdp_percentage": 14.2,
+  "population_in_100km": 5800000,
+  "inform_risk_score": 7.9,
+  "inform_vulnerability": 6.8,
+  "inform_coping_capacity": 8.5,
+  "inform_hazard_exposure": 7.2,
+  "secondary_risks": [
+    "Aftershocks",
+    "Building collapse",
+    "Infrastructure damage",
+    "Fire hazard"
+  ],
+  "major_aftershocks": [
+    {
+      "date": "2025-03-28",
+      "magnitude": 6.9,
+      "location": "Sagaing Region"
+    },
+    {
+      "date": "2025-03-29",
+      "magnitude": 6.4,
+      "location": "Magway Region"
+    },
+    {
+      "date": "2025-04-01",
+      "magnitude": 6.2,
+      "location": "Mandalay Division"
+    }
+  ],
+  "affected_regions": [
+    "Sagaing",
+    "Mandalay",
+    "Magway",
+    "Bagan",
+    "Bangkok metropolitan (cross-border impacts)"
+  ],
+  "rupture_type": "Supershear rupture",
+  "capital_damage": "Mandalay affected; Bangkok cross-border damage",
+  "notable_damage": "Bagan Temple complex sustained structural damage",
+  "responding_organizations": [
+    "UN OCHA",
+    "UNICEF",
+    "International Federation of Red Cross",
+    "WHO",
+    "WFP",
+    "ASEAN-AHA",
+    "UNDP",
+    "ADB",
+    "Médecins Sans Frontières",
+    "International Rescue Committee"
+  ],
+  "regional_response": {
+    "asean": "Emergency ASEAN Coordinating Centre for Humanitarian Assistance activated",
+    "thai_impact": "Cross-border damage in northern Thailand, 127 deaths",
+    "laos_impact": "Minor structural damage in border areas"
+  },
+  "un_appeal": {
+    "amount_usd": 287000000,
+    "date_issued": "2025-03-30"
+  },
+  "total_reliefweb_reports": 412,
+  "total_news_articles": 287,
+  "key_impacts": {
+    "infrastructure": "Bridges, roads, power lines extensively damaged",
+    "cultural_heritage": "Historic Buddhist temples and sites severely damaged",
+    "government_response": "Limited initial civilian access due to military restrictions"
+  },
+  "humanitarian_challenges": [
+    "Military junta controlling aid access",
+    "Ongoing civil conflict complicating response",
+    "Weak institutional capacity for disaster management",
+    "Border region coordination difficulties"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "Nepal 2015": {
+    "overall_statistics": {
+      "mean_compound": -0.2115,
+      "std_compound": 0.3499,
+      "min_compound": -0.872,
+      "max_compound": 0.4767,
+      "positive_mean": 0.0544,
+      "negative_mean": 0.1714,
+      "neutral_mean": 0.7742
+    },
+    "tone_classification": "Alarmist (high negative sentiment)",
+    "trajectory_classification": "Improving (sentiment becoming more positive)",
+    "trajectory_delta": 0.3011,
+    "volatility_3day_mean": NaN,
+    "volatility_7day_mean": NaN,
+    "total_headlines": 49
+  },
+  "Myanmar 2025": {
+    "overall_statistics": {
+      "mean_compound": -0.2841,
+      "std_compound": 0.3647,
+      "min_compound": -0.9413,
+      "max_compound": 0.4939,
+      "positive_mean": 0.0424,
+      "negative_mean": 0.2006,
+      "neutral_mean": 0.7571
+    },
+    "tone_classification": "Alarmist (high negative sentiment)",
+    "trajectory_classification": "Improving (sentiment becoming more positive)",
+    "trajectory_delta": 0.3815,
+    "volatility_3day_mean": NaN,
+    "volatility_7day_mean": NaN,
+    "total_headlines": 43
+  },
+  "comparison": {
+    "nepal_mean_compound": -0.2115,
+    "myanmar_mean_compound": -0.2841,
+    "nepal_tone": "Alarmist (high negative sentiment)",
+    "myanmar_tone": "Alarmist (high negative sentiment)",
+    "nepal_trajectory": "Improving (sentiment becoming more positive)",
+    "myanmar_trajectory": "Improving (sentiment becoming more positive)",
+    "mann_whitney_p_value": 0.3439,
+    "statistical_significance": "False",
+    "cohens_d": 0.2056,
+    "effect_size_interpretation": "small",
+    "finding": "Myanmar sentiment was statistically similar from Nepal (p=0.3439, d=0.2056)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "event_id": "eq-2015-000048-npl",
+  "event_name": "Nepal: Earthquakes - Apr 2015",
+  "disaster_type": "Earthquake",
+  "country": "Nepal",
+  "region": "South Asia",
+  "date_occurred": "2015-04-25",
+  "date_alert": "2015-04-25T06:11:00Z",
+  "magnitude": 7.8,
+  "epicenter": {
+    "latitude": 28.2471,
+    "longitude": 84.7302,
+    "depth_km": 15
+  },
+  "alert_level": "Red",
+  "deaths": 8962,
+  "injured": 21952,
+  "affected": 8000000,
+  "displaced": 2800000,
+  "houses_damaged": 279330,
+  "houses_destroyed": 505745,
+  "economic_loss_usd": 7000000000,
+  "gdp_percentage": 29.3,
+  "population_in_100km": 9500000,
+  "inform_risk_score": 5.8,
+  "inform_vulnerability": 5.2,
+  "inform_coping_capacity": 5.3,
+  "inform_hazard_exposure": 6.5,
+  "secondary_risks": [
+    "Aftershocks",
+    "Landslides",
+    "Avalanches",
+    "Flooding"
+  ],
+  "major_aftershocks": [
+    {
+      "date": "2015-05-12",
+      "magnitude": 7.3,
+      "location": "Kathmandu Valley"
+    },
+    {
+      "date": "2015-05-12",
+      "magnitude": 6.8,
+      "location": "Nuwakot"
+    }
+  ],
+  "affected_districts": 31,
+  "capital_damage": "Kathmandu extensively damaged",
+  "responding_organizations": [
+    "UN OCHA",
+    "UNICEF",
+    "International Federation of Red Cross",
+    "WHO",
+    "WFP",
+    "Médecins Sans Frontières",
+    "Oxfam",
+    "Save the Children",
+    "USAID",
+    "World Bank"
+  ],
+  "un_flash_appeal": {
+    "amount_usd": 415000000,
+    "date_issued": "2015-04-27"
+  },
+  "total_reliefweb_reports": 1847,
+  "total_news_articles": 523,
+  "key_impacts": {
+    "infrastructure": "Schools, hospitals, water systems damaged",
+    "agriculture": "Significant crop damage in affected regions",
+    "tourism": "Tourism industry halted, heritage sites damaged"
+  }
+}
